@@ -1,0 +1,33 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and runtime data
+logs/
+*.log
+
+# Local databases and knowledge stores
+knowledge/*.db
+knowledge/graph.db
+knowledge/vectors/
+knowledge/backups/
+
+# Environment and local config
+.env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/
+.DS_Store
